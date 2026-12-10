@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book a free test drive with CarPrice.com">
+    <link rel="stylesheet" href="style.css">
+    <title>Book Now - CarPrice.com</title>
+</head>
+<body>
+<header>
+    <h1>CarPrice.com</h1>
+    <p><mark>Book a free test drive</mark></p>
+    <hr>
+</header>
+
+<main>
+
+    <p><a href="sedans.html">&larr; Back to home</a></p>
+
+    <section>
+        <h2 class="center-heading">Book Now</h2>
+        <p class="center-heading">Fill in the form and we will call you to confirm your test drive.</p>
+
+        <form class="booking-form">
+
+            <!-- ===== STEP 1: YOU ===== -->
+            <fieldset>
+                <legend>Your details</legend>
+
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="city">City</label>
+                <select id="city" name="city" required>
+                    <option value="">Choose your city</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="mumbai">Mumbai</option>
+                    <option value="bengaluru">Bengaluru</option>
+                    <option value="hyderabad">Hyderabad</option>
+                    <option value="chennai">Chennai</option>
+                    <option value="kolkata">Kolkata</option>
+                    <option value="pune">Pune</option>
+                </select>
+            </fieldset>
+
+            <!-- ===== STEP 2: THE CAR ===== -->
+            <fieldset>
+                <legend>Which car?</legend>
+
+                <label for="car">Car</label>
+                <select id="car" name="car" required>
+                    <option value="">Choose a car</option>
+                    <optgroup label="Maruti Suzuki">
+                        <option value="alto-k10">Alto K10</option>
+                        <option value="wagon-r">Wagon R</option>
+                        <option value="swift">Swift</option>
+                        <option value="dzire">Dzire</option>
+                        <option value="baleno">Baleno</option>
+                        <option value="fronx">Fronx</option>
+                        <option value="brezza">Brezza</option>
+                        <option value="ertiga">Ertiga</option>
+                        <option value="grand-vitara">Grand Vitara</option>
+                    </optgroup>
+                    <optgroup label="Other brands">
+                        <option value="honda-city">Honda City</option>
+                        <option value="hyundai-verna">Hyundai Verna</option>
+                        <option value="skoda-slavia">Skoda Slavia</option>
+                    </optgroup>
+                </select>
+
+                <p class="question">Fuel</p>
+                <div class="choices">
+                    <input type="radio" id="petrol" name="fuel" value="petrol" required>
+                    <label for="petrol">Petrol</label>
+                    <input type="radio" id="cng" name="fuel" value="cng">
+                    <label for="cng">CNG</label>
+                    <input type="radio" id="hybrid" name="fuel" value="hybrid">
+                    <label for="hybrid">Hybrid</label>
+                </div>
+
+                <p class="question">Gearbox</p>
+                <div class="choices">
+                    <input type="radio" id="manual" name="gearbox" value="manual" required>
+                    <label for="manual">Manual</label>
+                    <input type="radio" id="automatic" name="gearbox" value="automatic">
+                    <label for="automatic">Automatic</label>
+                </div>
+            </fieldset>
+
+            <!-- ===== STEP 3: WHEN ===== -->
+            <fieldset>
+                <legend>When?</legend>
+
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Time</label>
+                <input type="time" id="time" name="time" min="09:00" max="19:00" required>
+                <small>Showroom open 9 AM to 7 PM</small>
+
+                <p class="question">Where?</p>
+                <div class="choices">
+                    <input type="radio" id="showroom" name="place" value="showroom" required>
+                    <label for="showroom">At the showroom</label>
+                    <input type="radio" id="home-drive" name="place" value="home">
+                    <label for="home-drive">At my home</label>
+                </div>
+            </fieldset>
+
+            <!-- ===== STEP 4: EXTRA ===== -->
+            <fieldset>
+                <legend>Anything else?</legend>
+
+                <label for="license">Driving licence (photo or PDF)</label>
+                <input type="file" id="license" name="license" accept=".pdf,.jpg,.jpeg,.png,.webp">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Any questions for us?" maxlength="300"></textarea>
+            </fieldset>
+
+            <div class="choices">
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">I agree to be contacted by phone or email</label>
+            </div>
+
+            <input type="submit" value="Book My Test Drive" class="book-button">
+        </form>
+    </section>
+
+</main>
+
+<hr>
+
+<footer>
+    <p>
+        Email: <a href="mailto:info@carprice.com">info@carprice.com</a>
+        <br>
+        Phone: <a href="tel:+910000000000">+91 00000 00000</a>
+    </p>
+    <p><small>&copy; 2026 CarPrice.com. All rights reserved.</small></p>
+</footer>
+
+</body>
+</html>

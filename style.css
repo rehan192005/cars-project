@@ -1,0 +1,284 @@
+body {
+    margin: 0;
+    background: linear-gradient(to bottom, #0f172a, #1e293b);
+    color: rgb(229, 231, 235);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: rgb(56, 189, 248);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid rgb(31, 41, 55);
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    background-color: black;
+    padding: 30px 20px;
+}
+
+header h1 {
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 36px;
+    border-radius: 12px;
+    display: inline-block;
+    border: 1px solid black;
+}
+
+header mark {
+    background-color: transparent;
+    color: rgb(148, 163, 184);
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    color: white;
+    font-size: 28px;
+    margin-top: 40px;
+}
+
+figure {
+    margin: 0;
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.brand-logo {
+    background-color: white;
+    padding: 15px;
+}
+
+figcaption {
+    color: rgb(148, 163, 184);
+    margin-top: 8px;
+}
+
+summary {
+    color: rgb(56, 189, 248);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.all-brands {
+    text-align: center;
+}
+
+.all-brands h2 {
+    text-align: left;
+}
+
+.brand-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+}
+
+.brand-box {
+    border: linear-gradient(to bottom, #0f172a, #1e293b);
+    border-radius: 10px;
+    padding: 16px 8px;
+    color: white;
+}
+
+.brand-box:hover {
+    background-color: rgb(248, 250, 252);
+    color: black;
+}
+
+.brand-box:hover a {
+    color: black;
+}
+
+.all-brands a {
+    color: white;
+    text-decoration: none;
+}
+
+.all-brands img {
+    background-color: white;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+aside {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    background-color: rgb(229, 231, 235);
+    color: black;
+    padding: 4px 18px;
+    border-radius: 8px 0 0 8px;
+}
+
+aside a {
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    background-color: rgb(2, 6, 23);
+    color: rgb(148, 163, 184);
+    padding: 30px 20px;
+}
+
+title {
+    height: 100px;
+    width: 100px;
+    padding: 1cm 2cm 3cm 4cm;
+}
+
+.home footer {
+    color: white
+}
+
+#suzuki {
+  color: white
+}
+
+.center-heading {
+    text-align: center;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.car-card {
+    background-color: rgb(30, 41, 59);
+    border: 1px solid rgb(51, 65, 85);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.car-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.car-card h3 {
+    color: white;
+    margin: 12px 16px 4px 16px;
+}
+
+.car-card p {
+    margin: 0 16px 16px 16px;
+}
+
+.car-card .price {
+    color: rgb(56, 189, 248);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.book-now {
+    display: block;
+    margin: 0 16px 16px 16px;
+    padding: 10px;
+    background-color: rgb(56, 189, 248);
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.book-now:hover {
+    background-color: white;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+.booking-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.booking-form fieldset {
+    border: 1px solid rgb(51, 65, 85);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+}
+
+.booking-form legend {
+    color: white;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.booking-form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(71, 85, 105);
+    border-radius: 8px;
+    background-color: rgb(30, 41, 59);
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+    color-scheme: dark;
+}
+
+.booking-form .question {
+    margin: 12px 0 4px 0;
+}
+
+.booking-form .choices input {
+    width: auto;
+}
+
+.booking-form .choices label {
+    display: inline;
+    margin-right: 16px;
+}
+
+.booking-form small {
+    color: rgb(148, 163, 184);
+}
+
+.booking-form .book-button {
+    background-color: rgb(56, 189, 248);
+    color: black;
+    font-weight: bold;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.booking-form .book-button:hover {
+    background-color: white;
+}
