@@ -4,135 +4,215 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="CarPrice.com - new sedans in India with prices and short info">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=15">
+    <script>if (localStorage.getItem("theme") === "light") document.documentElement.classList.add("light");</script>
     <title><strong>CarPrice.com</strong></title>
 </head>
 <body class="home">
-<header>
-    <h1>CarPrice.com</h1>
-    <p><mark>VIEW THE CAR AND BOOK A TEST DRIVE.</mark></p>
-    <hr>
-</header>
+<div class="sticky-top">
+<nav class="nav-bar">
+    <div class="history-buttons" role="group" aria-label="Page history">
+        <button type="button" class="history-button" aria-label="Go back" title="Back" onclick="if (history.length > 1) { history.back(); } else { location.href = 'index.html'; }">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+        </button>
+        <button type="button" class="history-button" aria-label="Go forward" title="Forward" onclick="history.forward()">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+    </div>
+    <a href="index.html" class="nav-logo">CarPrice<span>.com</span></a>
+    <a href="index.html" class="active">Home</a>
+    <div class="dropdown">
+        <a href="index.html#brands">Brands &#9662;</a>
+        <div class="dropdown-menu">
+            <a href="suzuki.html"><span class="dd-logo"><img src="assets/logos/maruti-suzuki.svg" alt="" width="34" height="22"></span>Maruti Suzuki</a>
+            <a href="honda.html"><span class="dd-logo"><img src="assets/logos/honda.svg" alt="" width="34" height="22"></span>Honda</a>
+            <a href="hyundai.html"><span class="dd-logo"><img src="assets/logos/hyundai.svg" alt="" width="34" height="22"></span>Hyundai</a>
+            <a href="skoda.html"><span class="dd-logo"><img src="assets/logos/skoda.svg" alt="" width="34" height="22"></span>Skoda</a>
+            <a href="toyota.html"><span class="dd-logo"><img src="assets/logos/toyota.svg" alt="" width="34" height="22"></span>Toyota</a>
+            <a href="audi.html"><span class="dd-logo"><img src="assets/logos/audi.svg" alt="" width="34" height="22"></span>Audi</a>
+            <a href="mercedes-benz.html"><span class="dd-logo"><img src="assets/logos/mercedes-benz.svg" alt="" width="34" height="22"></span>Mercedes-Benz</a>
+            <a href="bmw.html"><span class="dd-logo"><img src="assets/logos/bmw.svg" alt="" width="34" height="22"></span>BMW</a>
+            <a href="byd.html"><span class="dd-logo"><img src="assets/logos/byd.svg" alt="" width="34" height="22"></span>BYD</a>
+            <a href="tata.html"><span class="dd-logo"><img src="assets/logos/tata.svg" alt="" width="34" height="22"></span>Tata</a>
+            <a href="mahindra.html"><span class="dd-logo"><img src="assets/logos/mahindra.svg" alt="" width="34" height="22"></span>Mahindra</a>
+            <a href="kia.html"><span class="dd-logo"><img src="assets/logos/kia.svg" alt="" width="34" height="22"></span>Kia</a>
+            <a href="mg.html"><span class="dd-logo"><img src="assets/logos/mg.svg" alt="" width="34" height="22"></span>MG</a>
+            <a href="renault.html"><span class="dd-logo"><img src="assets/logos/renault.svg" alt="" width="34" height="22"></span>Renault</a>
+            <a href="volkswagen.html"><span class="dd-logo"><img src="assets/logos/volkswagen.svg" alt="" width="34" height="22"></span>Volkswagen</a>
+            <a href="nissan.html"><span class="dd-logo"><img src="assets/logos/nissan.svg" alt="" width="34" height="22"></span>Nissan</a>
+            <a href="jeep.html"><span class="dd-logo"><img src="assets/logos/jeep.svg" alt="" width="34" height="22"></span>Jeep</a>
+            <a href="volvo.html"><span class="dd-logo"><img src="assets/logos/volvo.svg" alt="" width="34" height="22"></span>Volvo</a>
+        </div>
+    </div>
+    <a href="book.html">Book Now</a>
+    <a href="about.html">About</a>
+    <form class="nav-search" role="search">
+        <input type="search" placeholder="Search cars or brands" aria-label="Search cars or brands">
+        <button type="submit">Search</button>
+    </form>
+    <span class="theme-switch">
+        <button type="button" class="switch" id="theme-toggle" role="switch" aria-checked="false" aria-label="Light mode" title="Light / dark mode"><span class="switch-thumb"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span></button>
+    </span>
+</nav>
+
+</div>
+<script src="theme.js"></script>
+
+<!-- ===== BIG PICTURE + CAR FINDER ===== -->
+<section class="hero">
+    <img class="hero-image" src="assets/hero-showroom.jpg" alt="A large car showroom with long rows of new cars in many colours" width="1920" height="872">
+
+    <div class="finder">
+        <div class="finder-top">
+            <h1>Find Your Right Car</h1>
+            <label class="city-select">
+                <select id="city" aria-label="Select city">
+                    <option value="">Select City</option>
+                    <option>Delhi</option>
+                    <option>Mumbai</option>
+                    <option>Bengaluru</option>
+                    <option>Chennai</option>
+                    <option>Hyderabad</option>
+                    <option>Kolkata</option>
+                    <option>Pune</option>
+                    <option>Ahmedabad</option>
+                    <option>Jaipur</option>
+                    <option>Lucknow</option>
+                </select>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            </label>
+        </div>
+
+        <form class="finder-search" role="search">
+            <input type="search" placeholder="Type to select car name" aria-label="Type to select car name" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="finder-suggest" aria-autocomplete="list">
+            <ul class="finder-suggest" id="finder-suggest" role="listbox" hidden></ul>
+            <button type="submit" class="finder-go" aria-label="Search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </button>
+        </form>
+
+        <div class="finder-filters">
+            <button type="button" class="filter-chip" data-filter="budget" aria-expanded="false" aria-controls="filter-panel"><span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span>Budget</button>
+            <button type="button" class="filter-chip" data-filter="body" aria-expanded="false" aria-controls="filter-panel"><span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>Body Type</button>
+            <button type="button" class="filter-chip" data-filter="fuel" aria-expanded="false" aria-controls="filter-panel"><span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h12M4 9h10M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0V9.8a2 2 0 0 0-.6-1.4L18 5"/></svg></span>Fuel Type</button>
+            <button type="button" class="filter-chip" data-filter="gear" aria-expanded="false" aria-controls="filter-panel"><span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><path d="M5 7v10M12 7v10M19 7v5H5"/></svg></span>Transmission</button>
+            <button type="button" class="filter-chip" data-filter="all" aria-expanded="false" aria-controls="filter-panel"><span class="chip-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></svg></span>All Filters</button>
+        </div>
+
+        <div class="filter-panel" id="filter-panel" hidden></div>
+        <div class="filter-results" id="filter-results" aria-live="polite" hidden></div>
+    </div>
+</section>
+<script src="home.js?v=7"></script>
+
+<!-- ===== NEW CARS ===== -->
+<section class="intro">
+    <div class="intro-card">
+        <div class="intro-text">
+            <p class="intro-eyebrow">New Cars</p>
+            <h2>Every popular car in India, in one place</h2>
+            <p>
+                Planning to buy a new car? With so many choices, finding the right one can be hard.
+                We have put together the most popular hatchbacks, sedans, SUVs and electric cars from
+                <strong>18 top brands</strong>, each with its price and a short review, so you can compare them
+                and book a <strong>free test drive</strong> in minutes.
+            </p>
+            <details>
+                <summary>Read More</summary>
+                <p>
+                    Maruti Suzuki, Honda and Hyundai sell the most sedans in India. If you want luxury, Audi, BMW and
+                    Mercedes-Benz are the top choices. For an electric sedan, look at BYD.
+                </p>
+            </details>
+        </div>
+        <ul class="intro-stats">
+            <li><strong>63</strong><span>cars with prices</span></li>
+            <li><strong>18</strong><span>top brands</span></li>
+            <li><strong>Free</strong><span>test drive booking</span></li>
+        </ul>
+    </div>
+</section>
 
 <main>
 
-    <!-- ===== BIG PICTURE ===== -->
-    <section>
-        <figure>
-            <img src="assets/cars/dzire.jpg" alt="Maruti Suzuki Dzire sedan" width="800" height="448" title="Find your next car">
-            <figcaption><strong>Find your next car</strong></figcaption>
-        </figure>
-    </section>
-
-    <!-- ===== NEW CARS ===== -->
-    <section>
-        <h2>New Cars</h2>
-        <p>
-            Planning to buy a new sedan? With so many choices, it is hard to find the right car for you.
-            So we are putting together a list of the most popular sedans in India, with their prices and a short info.
-        </p>
-        <details>
-            <summary>Read More</summary>
-            <p>
-                Maruti Suzuki, Honda and Hyundai sell the most sedans in India. If you want luxury, Audi, BMW and
-                Mercedes-Benz are the top choices. For an electric sedan, look at BYD.
-            </p>
-        </details>
-    </section>
-
     <!-- ===== ALL BRANDS ===== -->
-    <section class ="all-brands">
+    <section class ="all-brands" id="brands">
         <h2>All Brands</h2>
         <div class="brand-grid">
-            <div class="brand-box">
-                <a href="suzuki.html">
-                    <img src="assets/logos/maruti-suzuki.svg" alt="Maruti Suzuki logo" width="110" height="62">
-                    <br>Maruti Suzuki
-                </a>
-            </div>
-            <div class="brand-box">
+            <a href="suzuki.html" class="brand-box">
+                <img src="assets/logos/maruti-suzuki.svg" alt="Maruti Suzuki logo" width="110" height="62">
+                <br>Maruti Suzuki
+            </a>
+            <a href="honda.html" class="brand-box">
                 <img src="assets/logos/honda.svg" alt="Honda logo" width="110" height="62">
                 <br>Honda
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="hyundai.html" class="brand-box">
                 <img src="assets/logos/hyundai.svg" alt="Hyundai logo" width="110" height="62">
                 <br>Hyundai
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="skoda.html" class="brand-box">
                 <img src="assets/logos/skoda.svg" alt="Skoda logo" width="110" height="62">
                 <br>Skoda
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="toyota.html" class="brand-box">
                 <img src="assets/logos/toyota.svg" alt="Toyota logo" width="110" height="62">
                 <br>Toyota
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="audi.html" class="brand-box">
                 <img src="assets/logos/audi.svg" alt="Audi logo" width="110" height="62">
                 <br>Audi
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="mercedes-benz.html" class="brand-box">
                 <img src="assets/logos/mercedes-benz.svg" alt="Mercedes-Benz logo" width="110" height="62">
                 <br>Mercedes-Benz
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="bmw.html" class="brand-box">
                 <img src="assets/logos/bmw.svg" alt="BMW logo" width="110" height="62">
                 <br>BMW
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="byd.html" class="brand-box">
                 <img src="assets/logos/byd.svg" alt="BYD logo" width="110" height="62">
                 <br>BYD
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="tata.html" class="brand-box">
                 <img src="assets/logos/tata.svg" alt="Tata logo" width="110" height="62">
                 <br>Tata
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="mahindra.html" class="brand-box">
                 <img src="assets/logos/mahindra.svg" alt="Mahindra logo" width="110" height="62">
                 <br>Mahindra
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="kia.html" class="brand-box">
                 <img src="assets/logos/kia.svg" alt="Kia logo" width="110" height="62">
                 <br>Kia
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="mg.html" class="brand-box">
                 <img src="assets/logos/mg.svg" alt="MG logo" width="110" height="62">
                 <br>MG
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="renault.html" class="brand-box">
                 <img src="assets/logos/renault.svg" alt="Renault logo" width="110" height="62">
                 <br>Renault
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="volkswagen.html" class="brand-box">
                 <img src="assets/logos/volkswagen.svg" alt="Volkswagen logo" width="110" height="62">
                 <br>Volkswagen
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="nissan.html" class="brand-box">
                 <img src="assets/logos/nissan.svg" alt="Nissan logo" width="110" height="62">
                 <br>Nissan
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="jeep.html" class="brand-box">
                 <img src="assets/logos/jeep.svg" alt="Jeep logo" width="110" height="62">
                 <br>Jeep
-            </div>
-            <div class="brand-box">
+            </a>
+            <a href="volvo.html" class="brand-box">
                 <img src="assets/logos/volvo.svg" alt="Volvo logo" width="110" height="62">
                 <br>Volvo
-            </div>
+            </a>
         </div>
     </section>
-
-    <!-- ===== ASK THE EXPERTS BOX ===== -->
-    <aside>
-        <p>
-            <strong>Buying a New Car?</strong>
-            <br>
-            Ask the Experts
-            <br>
-            <a href="tel:+910000000000"><b>+91 00000 00000</b></a>
-            <br>
-            <small>(Toll free)</small>
-        </p>
-    </aside>
 
 </main>
 
@@ -147,5 +227,7 @@
     <p><small>&copy; 2026 CarPrice.com. All rights reserved.</small></p>
 </footer>
 
+<script src="datepicker.js"></script>
+<script src="search.js?v=7"></script>
 </body>
 </html>

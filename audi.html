@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Audi cars in India - price and short info">
+    <link rel="stylesheet" href="style.css?v=15">
+    <script>if (localStorage.getItem("theme") === "light") document.documentElement.classList.add("light");</script>
+    <title>Audi - CarPrice.com</title>
+</head>
+<body>
+<div class="sticky-top">
+<nav class="nav-bar">
+    <div class="history-buttons" role="group" aria-label="Page history">
+        <button type="button" class="history-button" aria-label="Go back" title="Back" onclick="if (history.length > 1) { history.back(); } else { location.href = 'index.html'; }">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+        </button>
+        <button type="button" class="history-button" aria-label="Go forward" title="Forward" onclick="history.forward()">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+    </div>
+    <a href="index.html" class="nav-logo">CarPrice<span>.com</span></a>
+    <a href="index.html">Home</a>
+    <div class="dropdown">
+        <a href="index.html#brands" class="active">Brands &#9662;</a>
+        <div class="dropdown-menu">
+            <a href="suzuki.html"><span class="dd-logo"><img src="assets/logos/maruti-suzuki.svg" alt="" width="34" height="22"></span>Maruti Suzuki</a>
+            <a href="honda.html"><span class="dd-logo"><img src="assets/logos/honda.svg" alt="" width="34" height="22"></span>Honda</a>
+            <a href="hyundai.html"><span class="dd-logo"><img src="assets/logos/hyundai.svg" alt="" width="34" height="22"></span>Hyundai</a>
+            <a href="skoda.html"><span class="dd-logo"><img src="assets/logos/skoda.svg" alt="" width="34" height="22"></span>Skoda</a>
+            <a href="toyota.html"><span class="dd-logo"><img src="assets/logos/toyota.svg" alt="" width="34" height="22"></span>Toyota</a>
+            <a href="audi.html" class="active"><span class="dd-logo"><img src="assets/logos/audi.svg" alt="" width="34" height="22"></span>Audi</a>
+            <a href="mercedes-benz.html"><span class="dd-logo"><img src="assets/logos/mercedes-benz.svg" alt="" width="34" height="22"></span>Mercedes-Benz</a>
+            <a href="bmw.html"><span class="dd-logo"><img src="assets/logos/bmw.svg" alt="" width="34" height="22"></span>BMW</a>
+            <a href="byd.html"><span class="dd-logo"><img src="assets/logos/byd.svg" alt="" width="34" height="22"></span>BYD</a>
+            <a href="tata.html"><span class="dd-logo"><img src="assets/logos/tata.svg" alt="" width="34" height="22"></span>Tata</a>
+            <a href="mahindra.html"><span class="dd-logo"><img src="assets/logos/mahindra.svg" alt="" width="34" height="22"></span>Mahindra</a>
+            <a href="kia.html"><span class="dd-logo"><img src="assets/logos/kia.svg" alt="" width="34" height="22"></span>Kia</a>
+            <a href="mg.html"><span class="dd-logo"><img src="assets/logos/mg.svg" alt="" width="34" height="22"></span>MG</a>
+            <a href="renault.html"><span class="dd-logo"><img src="assets/logos/renault.svg" alt="" width="34" height="22"></span>Renault</a>
+            <a href="volkswagen.html"><span class="dd-logo"><img src="assets/logos/volkswagen.svg" alt="" width="34" height="22"></span>Volkswagen</a>
+            <a href="nissan.html"><span class="dd-logo"><img src="assets/logos/nissan.svg" alt="" width="34" height="22"></span>Nissan</a>
+            <a href="jeep.html"><span class="dd-logo"><img src="assets/logos/jeep.svg" alt="" width="34" height="22"></span>Jeep</a>
+            <a href="volvo.html"><span class="dd-logo"><img src="assets/logos/volvo.svg" alt="" width="34" height="22"></span>Volvo</a>
+        </div>
+    </div>
+    <a href="book.html">Book Now</a>
+    <a href="about.html">About</a>
+    <form class="nav-search" role="search">
+        <input type="search" placeholder="Search cars or brands" aria-label="Search cars or brands">
+        <button type="submit">Search</button>
+    </form>
+    <span class="theme-switch">
+        <button type="button" class="switch" id="theme-toggle" role="switch" aria-checked="false" aria-label="Light mode" title="Light / dark mode"><span class="switch-thumb"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span></button>
+    </span>
+</nav>
+
+</div>
+<script src="theme.js"></script>
+
+<main>
+    <p class="center-text"><a href="index.html">&larr; Back to all brands</a></p>
+
+    <section>
+        <figure>
+            <img class="brand-logo" src="assets/logos/audi.svg" alt="Audi logo" width="200" height="112">
+            <figcaption class="brand-name"><strong>Audi</strong></figcaption>
+        </figure>
+        <p>
+            Audi is a German luxury brand known for quattro all-wheel drive and modern interiors.
+        </p>
+    </section>
+
+    <section>
+        <h2 class="center-heading">Popular Audi Cars</h2>
+
+        <div class="car-grid">
+
+            <article class="car-card" id="audi-q3">
+                <img src="assets/cars/audi-q3.jpg" alt="Audi Q3" width="960" height="642" loading="lazy">
+                <h3>Q3</h3>
+                <p class="price">From about &#8377;44 lakh</p>
+                <p>Compact luxury SUV, easy to drive in the city.</p>
+                <a href="book.html" class="book-now">Book Now</a>
+            </article>
+
+            <article class="car-card" id="audi-a4">
+                <img src="assets/cars/audi-a4.jpg" alt="Audi A4" width="960" height="720" loading="lazy">
+                <h3>A4</h3>
+                <p class="price">From about &#8377;45 lakh</p>
+                <p>Quiet, smooth luxury sedan.</p>
+                <a href="book.html" class="book-now">Book Now</a>
+            </article>
+
+            <article class="car-card" id="audi-a6">
+                <img src="assets/cars/audi-a6.jpg" alt="Audi A6" width="960" height="540" loading="lazy">
+                <h3>A6</h3>
+                <p class="price">From about &#8377;65 lakh</p>
+                <p>Big luxury sedan with a lot of rear legroom.</p>
+                <a href="book.html" class="book-now">Book Now</a>
+            </article>
+
+            <article class="car-card" id="audi-q5">
+                <img src="assets/cars/audi-q5.jpg" alt="Audi Q5" width="960" height="721" loading="lazy">
+                <h3>Q5</h3>
+                <p class="price">From about &#8377;66 lakh</p>
+                <p>Mid-size luxury SUV with quattro all-wheel drive.</p>
+                <a href="book.html" class="book-now">Book Now</a>
+            </article>
+
+        </div>
+
+        <p><small>Prices are rounded ex-showroom prices and change by city, year and version.</small></p>
+    </section>
+
+</main>
+
+<hr>
+
+<footer id="footer">
+    <p>
+        Email: <a href="mailto:info@carprice.com">info@carprice.com</a>
+        <br>
+        Phone: <a href="tel:+910000000000">+91 00000 00000</a>
+    </p>
+    <p><small>&copy; 2026 CarPrice.com. All rights reserved.</small></p>
+</footer>
+
+<script src="datepicker.js"></script>
+<script src="search.js?v=7"></script>
+</body>
+</html>

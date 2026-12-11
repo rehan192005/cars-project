@@ -3,12 +3,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THE SEDAN COMPANY</title>
+    <meta name="description" content="About CarPrice.com: compare prices of popular new cars in India and book a free test drive">
+    <link rel="stylesheet" href="style.css?v=15">
+    <script>if (localStorage.getItem("theme") === "light") document.documentElement.classList.add("light");</script>
+    <title>About Us - CarPrice.com</title>
 </head>
 <body>
-    <h1>About Us</h1>  <!-- FIXED: moved into body; a heading instead of p + strong -->
-    <p>We only sell popular sedans like BMW, Audi, and Mercedes-Benz.</p>
-    <p>We are a leading company in the sedan industry, dedicated to providing high-quality vehicles and exceptional customer service.</p>  <!-- FIXED: this text was outside any <p> -->
-    <a href = "index.html" target = "_top">Back to home</a>  <!-- FIXED: target="_top" opens it in the whole window, not inside the iframe box -->
+<div class="sticky-top">
+<nav class="nav-bar">
+    <div class="history-buttons" role="group" aria-label="Page history">
+        <button type="button" class="history-button" aria-label="Go back" title="Back" onclick="if (history.length > 1) { history.back(); } else { location.href = 'index.html'; }">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+        </button>
+        <button type="button" class="history-button" aria-label="Go forward" title="Forward" onclick="history.forward()">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+    </div>
+    <a href="index.html" class="nav-logo">CarPrice<span>.com</span></a>
+    <a href="index.html">Home</a>
+    <div class="dropdown">
+        <a href="index.html#brands">Brands &#9662;</a>
+        <div class="dropdown-menu">
+            <a href="suzuki.html"><span class="dd-logo"><img src="assets/logos/maruti-suzuki.svg" alt="" width="34" height="22"></span>Maruti Suzuki</a>
+            <a href="honda.html"><span class="dd-logo"><img src="assets/logos/honda.svg" alt="" width="34" height="22"></span>Honda</a>
+            <a href="hyundai.html"><span class="dd-logo"><img src="assets/logos/hyundai.svg" alt="" width="34" height="22"></span>Hyundai</a>
+            <a href="skoda.html"><span class="dd-logo"><img src="assets/logos/skoda.svg" alt="" width="34" height="22"></span>Skoda</a>
+            <a href="toyota.html"><span class="dd-logo"><img src="assets/logos/toyota.svg" alt="" width="34" height="22"></span>Toyota</a>
+            <a href="audi.html"><span class="dd-logo"><img src="assets/logos/audi.svg" alt="" width="34" height="22"></span>Audi</a>
+            <a href="mercedes-benz.html"><span class="dd-logo"><img src="assets/logos/mercedes-benz.svg" alt="" width="34" height="22"></span>Mercedes-Benz</a>
+            <a href="bmw.html"><span class="dd-logo"><img src="assets/logos/bmw.svg" alt="" width="34" height="22"></span>BMW</a>
+            <a href="byd.html"><span class="dd-logo"><img src="assets/logos/byd.svg" alt="" width="34" height="22"></span>BYD</a>
+            <a href="tata.html"><span class="dd-logo"><img src="assets/logos/tata.svg" alt="" width="34" height="22"></span>Tata</a>
+            <a href="mahindra.html"><span class="dd-logo"><img src="assets/logos/mahindra.svg" alt="" width="34" height="22"></span>Mahindra</a>
+            <a href="kia.html"><span class="dd-logo"><img src="assets/logos/kia.svg" alt="" width="34" height="22"></span>Kia</a>
+            <a href="mg.html"><span class="dd-logo"><img src="assets/logos/mg.svg" alt="" width="34" height="22"></span>MG</a>
+            <a href="renault.html"><span class="dd-logo"><img src="assets/logos/renault.svg" alt="" width="34" height="22"></span>Renault</a>
+            <a href="volkswagen.html"><span class="dd-logo"><img src="assets/logos/volkswagen.svg" alt="" width="34" height="22"></span>Volkswagen</a>
+            <a href="nissan.html"><span class="dd-logo"><img src="assets/logos/nissan.svg" alt="" width="34" height="22"></span>Nissan</a>
+            <a href="jeep.html"><span class="dd-logo"><img src="assets/logos/jeep.svg" alt="" width="34" height="22"></span>Jeep</a>
+            <a href="volvo.html"><span class="dd-logo"><img src="assets/logos/volvo.svg" alt="" width="34" height="22"></span>Volvo</a>
+        </div>
+    </div>
+    <a href="book.html">Book Now</a>
+    <a href="about.html" class="active">About</a>
+    <form class="nav-search" role="search">
+        <input type="search" placeholder="Search cars or brands" aria-label="Search cars or brands">
+        <button type="submit">Search</button>
+    </form>
+    <span class="theme-switch">
+        <button type="button" class="switch" id="theme-toggle" role="switch" aria-checked="false" aria-label="Light mode" title="Light / dark mode"><span class="switch-thumb"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span></button>
+    </span>
+</nav>
+
+</div>
+<script src="theme.js"></script>
+
+<!-- ===== ABOUT US ===== -->
+<section class="intro about-top">
+    <div class="intro-card">
+        <div class="intro-text">
+            <p class="intro-eyebrow">About Us</p>
+            <h1>We make choosing your next car simple</h1>
+            <p>
+                CarPrice.com brings the most popular new cars in India together in one place.
+                For every car you get the <strong>starting price</strong>, a short honest review and a photo,
+                so you can compare brands side by side and book a <strong>free test drive</strong> when you are ready.
+            </p>
+        </div>
+        <ul class="intro-stats">
+            <li><strong>63</strong><span>cars with prices</span></li>
+            <li><strong>18</strong><span>top brands</span></li>
+            <li><strong>Free</strong><span>test drive booking</span></li>
+        </ul>
+    </div>
+</section>
+
+<!-- ===== WHAT WE OFFER ===== -->
+<section class="about-section">
+    <p class="about-eyebrow">Why CarPrice.com</p>
+    <h2>What you get with us</h2>
+    <div class="about-cards">
+        <article class="about-card">
+            <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span>
+            <h3>Clear prices</h3>
+            <p>Every car shows its starting price up front, so you know your budget before you visit a showroom.</p>
+        </article>
+        <article class="about-card">
+            <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+            <h3>Every type of car</h3>
+            <p>Hatchbacks, sedans, SUVs, 7-seaters and electric cars, from budget picks to luxury models.</p>
+        </article>
+        <article class="about-card">
+            <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"/></svg></span>
+            <h3>Easy filters</h3>
+            <p>Find cars by budget, body type, fuel or gearbox in a few clicks on our home page.</p>
+        </article>
+        <article class="about-card">
+            <span class="about-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
+            <h3>Free test drives</h3>
+            <p>Pick a car and a date, and we will call you to set up your test drive, at no cost.</p>
+        </article>
+    </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="about-section">
+    <p class="about-eyebrow">How it works</p>
+    <h2>Three easy steps</h2>
+    <ol class="about-steps">
+        <li><span class="step-number">1</span><h3>Search or filter</h3><p>Type a car name, or use the filters to see cars that fit you.</p></li>
+        <li><span class="step-number">2</span><h3>Compare</h3><p>Check prices and short reviews of cars from different brands.</p></li>
+        <li><span class="step-number">3</span><h3>Book a test drive</h3><p>Click Book Now on any car, choose a date, and we will call you.</p></li>
+    </ol>
+</section>
+
+<!-- ===== CALL TO ACTION ===== -->
+<section class="about-section">
+    <div class="about-cta">
+        <h2>Ready to find your car?</h2>
+        <p>Browse all 18 brands or book your free test drive today.</p>
+        <div class="about-buttons">
+            <a href="index.html#brands" class="about-button">See all brands</a>
+            <a href="book.html" class="about-button about-button-outline">Book a test drive</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>
+        Email: <a href="mailto:info@carprice.com">info@carprice.com</a>
+        <br>
+        Phone: <a href="tel:+910000000000">+91 00000 00000</a>
+    </p>
+    <p><small>&copy; 2026 CarPrice.com. All rights reserved.</small></p>
+</footer>
+
+<script src="search.js?v=7"></script>
 </body>
 </html>

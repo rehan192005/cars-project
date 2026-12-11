@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    background: linear-gradient(to bottom, #0f172a, #1e293b);
+    background-color: black;
     color: rgb(229, 231, 235);
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
@@ -87,24 +87,15 @@ summary {
 
 .brand-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 60px;
 }
 
 .brand-box {
-    border: linear-gradient(to bottom, #0f172a, #1e293b);
+    border: none;
     border-radius: 10px;
     padding: 16px 8px;
     color: white;
-}
-
-.brand-box:hover {
-    background-color: rgb(248, 250, 252);
-    color: black;
-}
-
-.brand-box:hover a {
-    color: black;
 }
 
 .all-brands a {
@@ -116,22 +107,6 @@ summary {
     background-color: white;
     padding: 6px;
     border-radius: 6px;
-}
-
-aside {
-    position: fixed;
-    right: 0;
-    top: 50%;
-    background-color: rgb(229, 231, 235);
-    color: black;
-    padding: 4px 18px;
-    border-radius: 8px 0 0 8px;
-}
-
-aside a {
-    color: black;
-    font-size: 20px;
-    text-decoration: none;
 }
 
 footer {
@@ -147,12 +122,16 @@ title {
     padding: 1cm 2cm 3cm 4cm;
 }
 
-.home footer {
+footer {
     color: white
 }
 
 #suzuki {
   color: white
+}
+
+.brand-name {
+    color: white;
 }
 
 .center-heading {
@@ -170,6 +149,16 @@ title {
     border: 1px solid rgb(51, 65, 85);
     border-radius: 12px;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.car-card[hidden] {
+    display: none;
+}
+
+.car-card .book-now {
+    margin-top: auto;
 }
 
 .car-card img {
@@ -281,4 +270,1439 @@ footer a {
 
 .booking-form .book-button:hover {
     background-color: white;
+}
+      
+
+.center-text a {
+    color: white;
+    text-decoration: none;
+}
+.nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: black;
+    text-align: center;
+    padding: 14px 0;
+    border-bottom: 1px solid rgb(51, 65, 85);
+}
+
+.nav-bar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 14px;
+    padding: 6px 4px;
+    font-weight: bold;
+}
+
+.nav-bar a:hover,
+.nav-bar .active {
+    color: rgb(56, 189, 248);
+    border-bottom: 2px solid rgb(56, 189, 248);
+}
+
+.dropdown {
+    display: inline-block;
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 480px;
+    padding: 18px 10px 10px;
+    background-color: black;
+    border: 1px solid rgb(51, 65, 85);
+    border-radius: 10px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+}
+
+.dropdown-menu a {
+    margin: 0;
+    padding: 8px 10px;
+    font-weight: normal;
+    text-align: left;
+    border-radius: 6px;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu .active {
+    border-bottom: none;
+    background-color: rgb(30, 41, 59);
+}
+
+.aero-shards {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -1;
+}
+
+header,
+footer {
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.nav-bar {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.tech-text {
+    position: relative;
+    touch-action: pan-y;
+    user-select: none;
+}
+
+.tech-text-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+header .tech-title {
+    display: block;
+    margin: 20px 0;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    font-size: min(150px, 12vw);
+    letter-spacing: -0.05em;
+    line-height: 1.2;
+}
+
+.text-loop {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.text-loop--draggable {
+    cursor: grab;
+    touch-action: pan-y;
+}
+
+.text-loop-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.text-loop-text {
+    user-select: none;
+}
+
+.text-loop-measure {
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.sticky-top {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-search {
+    display: inline-block;
+    margin-left: 14px;
+}
+
+.nav-search input {
+    width: 200px;
+    padding: 7px 12px;
+    background-color: rgb(30, 41, 59);
+    color: white;
+    border: 1px solid rgb(71, 85, 105);
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.nav-search input:focus {
+    outline: none;
+    border-color: rgb(56, 189, 248);
+}
+
+.nav-search button {
+    padding: 7px 14px;
+    background-color: rgb(56, 189, 248);
+    color: black;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav-search button:hover {
+    background-color: white;
+}
+
+.car-grid.single-car {
+    grid-template-columns: minmax(0, 360px);
+    justify-content: center;
+}
+
+.show-all {
+    text-align: center;
+}
+
+.show-all a {
+    color: rgb(56, 189, 248);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-bar .nav-logo {
+    font-size: 22px;
+    font-weight: 800;
+    margin-right: 30px;
+    color: white;
+}
+
+.nav-logo span {
+    color: rgb(56, 189, 248);
+}
+
+.nav-bar .nav-logo:hover {
+    color: white;
+    border-bottom: none;
+}
+
+.history-buttons {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: row;
+}
+
+.history-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 30px;
+    padding: 0;
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgb(71, 85, 105);
+    cursor: pointer;
+}
+
+.history-button:first-child {
+    border-radius: 6px 0 0 6px;
+}
+
+.history-button:last-child {
+    border-radius: 0 6px 6px 0;
+    margin-left: -1px;
+}
+
+.date-popover {
+    position: absolute;
+    z-index: 50;
+    width: 270px;
+    padding: 16px;
+    background-color: rgb(15, 23, 42);
+    color: white;
+    border: 1px solid rgb(51, 65, 85);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.dp-close {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    background: none;
+    border: none;
+    color: rgb(148, 163, 184);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.dp-title {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+.dp-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 8px 12px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgb(71, 85, 105);
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.dp-trigger[data-empty="true"] {
+    color: rgb(148, 163, 184);
+}
+
+.dp-calendar {
+    margin-top: 10px;
+}
+
+.dp-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.dp-month {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.dp-nav {
+    width: 28px;
+    height: 28px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgb(71, 85, 105);
+    border-radius: 6px;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.dp-nav:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.dp-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+    text-align: center;
+}
+
+.dp-weekday {
+    font-size: 12px;
+    color: rgb(148, 163, 184);
+    padding: 4px 0;
+}
+
+.dp-day {
+    height: 32px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.dp-day:hover {
+    background-color: rgb(30, 41, 59);
+}
+
+.dp-day:disabled {
+    color: rgb(71, 85, 105);
+    cursor: default;
+    background-color: transparent;
+}
+
+.dp-today {
+    border: 1px solid rgb(71, 85, 105);
+}
+
+.dp-selected,
+.dp-selected:hover {
+    background-color: rgb(56, 189, 248);
+    color: black;
+    font-weight: bold;
+}
+
+.dp-continue {
+    display: block;
+    margin-top: 12px;
+    padding: 10px;
+    background-color: rgb(56, 189, 248);
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.dp-continue[aria-disabled="true"] {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.theme-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 16px;
+    vertical-align: middle;
+}
+
+.theme-switch label {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.switch {
+    position: relative;
+    width: 46px;
+    height: 26px;
+    padding: 0;
+    border: none;
+    border-radius: 999px;
+    background-color: rgb(71, 85, 105);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.switch[aria-checked="true"] {
+    background-color: rgb(56, 189, 248);
+}
+
+.switch-thumb {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0f172a;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s;
+}
+
+.switch[aria-checked="true"] .switch-thumb {
+    transform: translateX(20px);
+}
+
+.switch-thumb svg {
+    width: 13px;
+    height: 13px;
+}
+
+.switch .icon-sun,
+.switch[aria-checked="true"] .icon-moon {
+    display: none;
+}
+
+.switch[aria-checked="true"] .icon-sun {
+    display: block;
+}
+
+.switch:focus-visible {
+    outline: 2px solid rgb(56, 189, 248);
+    outline-offset: 2px;
+}
+
+.light body {
+    background: white;
+    color: #1e293b;
+}
+
+.light hr {
+    border-top-color: rgb(226, 232, 240);
+}
+
+.light header,
+.light footer {
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.light header .tech-title {
+    color: #0f172a;
+}
+
+.light header mark,
+.light figcaption,
+.light .booking-form small {
+    color: rgb(71, 85, 105);
+}
+
+.light h2,
+.light footer,
+.light footer a,
+.light #suzuki,
+.light .brand-name,
+.light .brand-box,
+.light .all-brands a,
+.light .center-text a,
+.light .booking-form legend {
+    color: #0f172a;
+}
+
+.light summary,
+.light .show-all a,
+.light .car-card .price {
+    color: rgb(2, 132, 199);
+}
+
+.light .car-card {
+    background-color: white;
+    border-color: rgb(226, 232, 240);
+}
+
+.light .car-card h3 {
+    color: #0f172a;
+}
+
+.light .book-now:hover,
+.light .booking-form .book-button:hover,
+.light .nav-search button:hover {
+    background-color: #0f172a;
+    color: white;
+}
+
+.light .booking-form fieldset {
+    border-color: rgb(203, 213, 225);
+}
+
+.light .booking-form input,
+.light .booking-form select,
+.light .booking-form textarea {
+    background-color: white;
+    color: #0f172a;
+    border-color: rgb(203, 213, 225);
+    color-scheme: light;
+}
+
+.light .nav-bar {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-bottom-color: rgb(226, 232, 240);
+}
+
+.light .nav-bar a,
+.light .theme-switch label,
+.light .history-button {
+    color: #0f172a;
+}
+
+.light .nav-bar a:hover,
+.light .nav-bar .active {
+    color: rgb(2, 132, 199);
+    border-bottom-color: rgb(2, 132, 199);
+}
+
+.light .nav-bar .nav-logo,
+.light .nav-bar .nav-logo:hover {
+    color: #0f172a;
+}
+
+.light .dropdown-menu {
+    background-color: white;
+    border-color: rgb(226, 232, 240);
+}
+
+.light .dropdown-menu a:hover,
+.light .dropdown-menu .active {
+    border-bottom: none;
+    background-color: rgb(241, 245, 249);
+}
+
+.light .nav-search input {
+    background-color: white;
+    color: #0f172a;
+    border-color: rgb(203, 213, 225);
+}
+
+.light .history-button {
+    border-color: rgb(203, 213, 225);
+}
+
+.light .switch:not([aria-checked="true"]) {
+    background-color: rgb(203, 213, 225);
+}
+
+.light .date-popover {
+    background-color: white;
+    color: #0f172a;
+    border-color: rgb(226, 232, 240);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.15);
+}
+
+.light .dp-trigger,
+.light .dp-nav,
+.light .dp-day {
+    color: #0f172a;
+}
+
+.light .dp-trigger,
+.light .dp-nav,
+.light .dp-today {
+    border-color: rgb(203, 213, 225);
+}
+
+.light .dp-trigger[data-empty="true"] {
+    color: rgb(100, 116, 139);
+}
+
+.light .dp-day:hover {
+    background-color: rgb(241, 245, 249);
+}
+
+.light .dp-day:disabled {
+    color: rgb(203, 213, 225);
+    background-color: transparent;
+}
+
+.light .dp-selected,
+.light .dp-selected:hover {
+    background-color: rgb(56, 189, 248);
+    color: black;
+}
+
+.tagline {
+    margin: 0 0 20px;
+}
+
+.tagline mark {
+    color: white;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.light .tagline mark {
+    color: #0f172a;
+}
+
+/* ===== Home page: big picture with the car finder ===== */
+.hero {
+    max-width: 1800px;
+    margin: 16px auto 0;
+    padding: 0 28px;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: min(620px, 45vw);
+    object-fit: cover;          /* fill the box without squashing the photo */
+    border-radius: 24px;
+}
+
+/* The dark panel that sits over the bottom of the picture */
+.finder {
+    position: relative;
+    max-width: 1130px;
+    margin: -52px auto 0;       /* minus = pull it up over the picture */
+    padding: 28px 50px 10px;
+    background-color: black;
+    border-radius: 18px 18px 0 0;
+}
+
+.finder-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.finder h1 {
+    margin: 0;
+    font-size: 28px;
+    color: white;
+}
+
+.city-select {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+}
+
+.city-select select {
+    appearance: none;           /* hide the normal dropdown arrow */
+    background: transparent;
+    border: none;
+    border-bottom: 2px dotted currentColor;
+    color: inherit;
+    font: 700 22px Arial, sans-serif;
+    padding: 0 2px 2px;
+    cursor: pointer;
+}
+
+.city-select option {
+    color: black;
+    background-color: white;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.city-select svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* The long rounded search box */
+.finder-search {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px 14px 26px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 34px;
+}
+
+.finder-search:focus-within {
+    border-color: rgb(127, 214, 196);
+}
+
+
+
+
+.finder-search input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 19px;
+}
+
+.finder-search input::placeholder {
+    color: rgb(203, 213, 225);
+}
+
+.finder-go {
+    display: flex;
+    padding: 4px;
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.finder-go svg {
+    width: 26px;
+    height: 26px;
+}
+
+/* The row of filter buttons */
+.finder-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.filter-chip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 46px;
+    padding: 0 15px 0 0;
+    background-color: rgb(12, 24, 32);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.chip-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    align-self: stretch;
+    background-color: rgb(28, 44, 52);
+    color: rgb(160, 190, 190);
+}
+
+.chip-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Small screens: less padding, smaller text */
+@media (max-width: 700px) {
+    .hero { padding: 0 12px; }
+    .finder { margin-top: -24px; padding: 20px 16px 6px; }
+    .finder h1 { font-size: 22px; }
+    .city-select select { font-size: 17px; }
+    .finder-search input { font-size: 16px; }
+}
+
+/* Light mode for the car finder */
+.light .finder { background-color: white; }
+.light .finder h1,
+.light .city-select,
+.light .finder-search input,
+.light .finder-go,
+.light .filter-chip { color: rgb(15, 23, 42); }
+.light .finder-search { border-color: rgba(15, 23, 42, 0.25); }
+.light .finder-search input::placeholder { color: rgb(100, 116, 139); }
+.light .filter-chip { background-color: white; border-color: rgba(15, 23, 42, 0.15); }
+.light .chip-icon { background-color: rgb(226, 240, 237); color: rgb(15, 90, 80); }
+
+/* ----- Filter buttons: open state, count badge ----- */
+.filter-chip[aria-expanded="true"],
+.filter-chip.has-picks {
+    border-color: rgb(127, 214, 196);
+}
+
+.chip-count {
+    min-width: 22px;
+    height: 22px;
+    margin-left: -4px;
+    border-radius: 11px;
+    background-color: rgb(127, 214, 196);
+    color: rgb(15, 40, 45);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 22px;
+    text-align: center;
+}
+
+/* The box with the choices, under the filter buttons */
+.filter-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 40px;
+    margin-top: 16px;
+    padding: 18px 20px;
+    background-color: rgb(12, 24, 32);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+}
+
+.filter-panel[hidden],
+.filter-results[hidden] {
+    display: none;
+}
+
+.filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.filter-group-title {
+    width: 100%;
+    margin: 0 0 4px;
+    color: rgb(148, 163, 184);
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.filter-option {
+    padding: 8px 14px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.filter-option[aria-pressed="true"] {
+    background-color: rgb(127, 214, 196);
+    border-color: rgb(127, 214, 196);
+    color: rgb(15, 40, 45);
+}
+
+/* The cars that fit the filters */
+.filter-results {
+    margin-top: 20px;
+}
+
+.results-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.results-top p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.results-clear {
+    background: transparent;
+    border: none;
+    color: rgb(127, 214, 196);
+    font-size: 15px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.results-none {
+    color: rgb(148, 163, 184);
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.result-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 12px;
+    background-color: rgb(12, 24, 32);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    overflow: hidden;
+}
+
+.result-card:hover {
+    border-color: rgb(127, 214, 196);
+}
+
+.result-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 6px;
+}
+
+.result-card strong,
+.result-card span {
+    padding: 0 12px;
+}
+
+.result-price {
+    color: rgb(127, 214, 196);
+    font-weight: 700;
+}
+
+.result-tags {
+    color: rgb(148, 163, 184);
+    font-size: 13px;
+}
+
+/* Light mode for the filters */
+.light .filter-panel,
+.light .result-card { background-color: white; border-color: rgba(15, 23, 42, 0.15); }
+.light .filter-option { color: rgb(15, 23, 42); border-color: rgba(15, 23, 42, 0.25); }
+.light .filter-option[aria-pressed="true"] { color: rgb(15, 40, 45); }
+.light .result-card { color: rgb(15, 23, 42); }
+.light .result-price,
+.light .results-clear { color: rgb(15, 118, 110); }
+.light .results-top p { color: rgb(15, 23, 42); }
+
+/* ===== Black nav bar and footer (in dark and light mode) ===== */
+.nav-bar,
+.light .nav-bar {
+    background-color: black;
+    border-bottom-color: rgb(51, 65, 85);
+}
+
+.light .nav-bar a,
+.light .nav-bar .nav-logo,
+.light .nav-bar .nav-logo:hover {
+    color: white;
+}
+
+.light .nav-bar a:hover,
+.light .nav-bar .active {
+    color: rgb(56, 189, 248);
+    border-bottom-color: rgb(56, 189, 248);
+}
+
+.light .nav-logo span {
+    color: rgb(56, 189, 248);
+}
+
+.light .dropdown-menu {
+    background-color: black;
+    border-color: rgb(51, 65, 85);
+}
+
+.light .dropdown-menu a:hover,
+.light .dropdown-menu .active {
+    background-color: rgb(30, 41, 59);
+}
+
+.light .nav-search input {
+    background-color: rgb(30, 41, 59);
+    color: white;
+    border-color: rgb(71, 85, 105);
+}
+
+.light .nav-search input::placeholder {
+    color: rgb(148, 163, 184);
+}
+
+.light .nav-search button {
+    background-color: rgb(56, 189, 248);
+    color: black;
+}
+
+.light .nav-search button:hover {
+    background-color: white;
+}
+
+.light .history-button {
+    color: white;
+    border-color: rgb(71, 85, 105);
+}
+
+footer,
+.light footer {
+    background-color: rgb(15, 23, 62);   /* dark blue */
+    color: white;
+}
+
+.light footer a {
+    color: rgb(56, 189, 248);
+}
+
+/* ===== Filter choices open as a dropdown under the clicked button ===== */
+.filter-panel {
+    position: absolute;         /* float over the page, under the button */
+    z-index: 30;
+    margin-top: 0;
+    width: max-content;
+    max-width: calc(100% - 20px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.filter-panel.wide {
+    left: 50px;
+    right: 50px;
+    width: auto;
+    max-width: none;
+}
+
+@media (max-width: 700px) {
+    .filter-panel.wide { left: 10px; right: 10px; }
+}
+
+.light .filter-panel {
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+}
+
+/* ===== Suggestions under the big search box ===== */
+.finder-search {
+    position: relative;
+}
+
+.finder-suggest {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 40;
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+    background-color: rgb(12, 24, 32);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.finder-suggest[hidden] {
+    display: none;
+}
+
+.finder-suggest li {
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.finder-suggest li:hover,
+.finder-suggest li.is-highlighted {
+    background-color: rgb(28, 44, 52);
+    color: rgb(127, 214, 196);
+}
+
+.finder-suggest .suggest-none {
+    color: rgb(148, 163, 184);
+    cursor: default;
+}
+
+.light .finder-suggest {
+    background-color: white;
+    border-color: rgba(15, 23, 42, 0.15);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+}
+
+.light .finder-suggest li { color: rgb(15, 23, 42); }
+.light .finder-suggest li:hover,
+.light .finder-suggest li.is-highlighted { background-color: rgb(226, 240, 237); color: rgb(15, 90, 80); }
+
+/* ===== Home page: New Cars panel (full width, same look as the finder) ===== */
+.intro {
+    max-width: 1800px;
+    margin: 50px auto 0;
+    padding: 0 28px;
+}
+
+.intro-card {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;   /* text wider, facts narrower */
+    gap: 50px;
+    align-items: center;
+    padding: 50px 60px;
+    background-color: rgb(12, 24, 32);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+}
+
+.intro-text .intro-eyebrow {
+    margin: 0 0 10px;
+    color: rgb(127, 214, 196);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.intro h2 {
+    margin: 0 0 18px;
+    font-size: 36px;
+    line-height: 1.2;
+    color: white;
+}
+
+.intro-text p {
+    margin: 0 0 16px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgb(203, 213, 225);
+}
+
+.intro-text strong {
+    color: rgb(127, 214, 196);
+}
+
+.intro summary {
+    color: rgb(127, 214, 196);
+    font-size: 17px;
+}
+
+.intro details p {
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+/* The three facts on the right */
+.intro-stats {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.intro-stats li {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    padding: 18px 24px;
+    background-color: rgb(28, 44, 52);
+    border-radius: 14px;
+}
+
+.intro-stats strong {
+    min-width: 100px;
+    font-size: 34px;
+    color: rgb(127, 214, 196);
+}
+
+.intro-stats span {
+    font-size: 17px;
+    color: rgb(203, 213, 225);
+}
+
+@media (max-width: 900px) {
+    .intro { padding: 0 12px; }
+    .intro-card { grid-template-columns: 1fr; gap: 28px; padding: 30px 22px; }
+    .intro h2 { font-size: 28px; }
+}
+
+/* Light mode */
+.light .intro-card { background-color: rgb(240, 249, 247); border-color: rgba(15, 23, 42, 0.1); }
+.light .intro h2 { color: rgb(15, 23, 42); }
+.light .intro-text p,
+.light .intro-stats span { color: rgb(51, 65, 85); }
+.light .intro-text .intro-eyebrow,
+.light .intro-text strong,
+.light .intro summary,
+.light .intro-stats strong { color: rgb(15, 118, 110); }
+.light .intro-stats li { background-color: white; }
+
+/* ===== About page ===== */
+.about-top {
+    margin-top: 30px;
+}
+
+.intro h1 {
+    margin: 0 0 18px;
+    font-size: 40px;
+    line-height: 1.2;
+    color: white;
+}
+
+.about-section {
+    max-width: 1800px;
+    margin: 70px auto 0;
+    padding: 0 88px;            /* lines up with the text inside the card above */
+}
+
+.about-eyebrow {
+    margin: 0 0 8px;
+    color: rgb(127, 214, 196);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.about-section h2 {
+    margin: 0 0 26px;
+    font-size: 32px;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.about-card {
+    padding: 28px 24px;
+    background-color: rgb(12, 24, 32);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+}
+
+.about-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 18px;
+    background-color: rgb(28, 44, 52);
+    border-radius: 12px;
+    color: rgb(127, 214, 196);
+}
+
+.about-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.about-card h3,
+.about-steps h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    color: white;
+}
+
+.about-card p,
+.about-steps p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgb(203, 213, 225);
+}
+
+.about-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about-steps li {
+    padding: 28px 24px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-bottom: 16px;
+    border-radius: 50%;
+    background-color: rgb(127, 214, 196);
+    color: rgb(15, 40, 45);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.about-cta {
+    margin-bottom: 70px;
+    padding: 50px 30px;
+    text-align: center;
+    background-color: rgb(12, 24, 32);
+    border: 1px solid rgba(127, 214, 196, 0.4);
+    border-radius: 24px;
+}
+
+.about-cta h2 {
+    margin-bottom: 10px;
+}
+
+.about-cta p {
+    margin: 0 0 26px;
+    font-size: 18px;
+    color: rgb(203, 213, 225);
+}
+
+.about-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+.about-button {
+    padding: 13px 28px;
+    border: 2px solid rgb(127, 214, 196);
+    border-radius: 30px;
+    background-color: rgb(127, 214, 196);
+    color: rgb(15, 40, 45);
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.about-button-outline {
+    background-color: transparent;
+    color: rgb(127, 214, 196);
+}
+
+.about-button:hover {
+    background-color: white;
+    border-color: white;
+    color: rgb(15, 40, 45);
+}
+
+@media (max-width: 1000px) {
+    .about-cards { grid-template-columns: repeat(2, 1fr); }
+    .about-section { padding: 0 28px; }
+}
+
+@media (max-width: 700px) {
+    .about-cards,
+    .about-steps { grid-template-columns: 1fr; }
+    .about-section { padding: 0 12px; }
+    .intro h1 { font-size: 30px; }
+}
+
+/* Light mode */
+.light .intro h1,
+.light .about-card h3,
+.light .about-steps h3 { color: rgb(15, 23, 42); }
+.light .about-card p,
+.light .about-steps p,
+.light .about-cta p { color: rgb(51, 65, 85); }
+.light .about-eyebrow { color: rgb(15, 118, 110); }
+.light .about-card,
+.light .about-cta { background-color: rgb(240, 249, 247); border-color: rgba(15, 23, 42, 0.1); }
+.light .about-steps li { border-color: rgba(15, 23, 42, 0.12); }
+.light .about-icon { background-color: white; color: rgb(15, 118, 110); }
+.light .about-button-outline { color: rgb(15, 118, 110); border-color: rgb(15, 118, 110); }
+.light .about-button:hover { background-color: rgb(15, 118, 110); border-color: rgb(15, 118, 110); color: white; }
+
+/* ===== Brand logos in the nav dropdown ===== */
+.dropdown-menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* A small white box so dark logos show on the black menu */
+.dd-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 40px;
+    height: 28px;
+    background-color: white;
+    border-radius: 6px;
+}
+
+.dd-logo img {
+    max-width: 32px;
+    max-height: 20px;
+    width: auto;
+    height: auto;
+}
+
+.light .dd-logo {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dropdown-menu {
+    width: 560px;
+}
+
+.dropdown-menu a {
+    white-space: nowrap;
+}
+
+/* ===== Light mode: white brand dropdown ===== */
+.light .nav-bar .dropdown-menu {
+    background-color: white;
+    border-color: rgb(226, 232, 240);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+}
+
+.light .nav-bar .dropdown-menu a {
+    color: rgb(15, 23, 42);
+}
+
+.light .nav-bar .dropdown-menu a:hover,
+.light .nav-bar .dropdown-menu .active {
+    background-color: rgb(241, 245, 249);
+    color: rgb(3, 105, 161);
+}
+
+.light .dd-logo {
+    border: 1px solid rgb(226, 232, 240);
 }
